@@ -1,0 +1,1713 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<!--
+   ______                            __
+  / ____/___  ____ ___  ____  __  __/ /____  _____
+ / /   / __ \/ __ `__ \/ __ \/ / / / __/ _ \/ ___/
+/ /___/ /_/ / / / / / / /_/ / /_/ / /_/  __/ /
+\____/\____/_/ /_/ /_/ .___/\__,_/\__/\___/_/
+                    /_/
+        Created with Perplexity Computer
+        https://www.perplexity.ai/computer
+-->
+
+<!-- Perplexity Computer Attribution — SEO Meta Tags -->
+<meta name="generator" content="Perplexity Computer">
+<meta name="author" content="Perplexity Computer">
+<meta property="og:see_also" content="https://www.perplexity.ai/computer">
+<link rel="author" href="https://www.perplexity.ai/computer">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>소상공인 정책자금 전문 컨설팅 | AI 매칭 시스템</title>
+<meta name="description" content="고객 정보 입력 즉시 맞춤 정책자금 매칭. 중소벤처기업부·신용보증재단·서민금융 전 상품 분석. 승인율 70% 이상의 전문 컨설팅 서비스.">
+<meta property="og:title" content="소상공인 정책자금 전문 컨설팅 | AI 매칭 시스템">
+<meta property="og:description" content="고객 정보 입력 즉시 맞춤 정책자금 매칭. 전문 컨설턴트가 신청부터 승인까지 함께합니다.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="hero-consultant.png">
+<meta property="og:image:alt" content="서울 전경이 보이는 사무실에서 정책자금 서류를 검토하는 전문 컨설턴트">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="소상공인 정책자금 전문 컨설팅 | AI 매칭 시스템">
+<meta name="twitter:description" content="고객 정보 입력 즉시 맞춤 정책자금 매칭. 전문 컨설턴트가 신청부터 승인까지 함께합니다.">
+<meta name="twitter:image" content="hero-consultant.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b3f6e'/%3E%3Cpath d='M16 44V24l16-9 16 9v20' fill='none' stroke='%237db8e8' stroke-width='3' stroke-linejoin='round'/%3E%3Crect x='26' y='30' width='12' height='12' rx='2' fill='white'/%3E%3Ccircle cx='47' cy='18' r='7' fill='%23b8860b'/%3E%3Cpath d='M43.5 18l2.1 2.4L50.5 15' fill='none' stroke='white' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="hero-consultant.png">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700&family=Noto+Serif+KR:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* ===== DESIGN TOKENS ===== */
+:root, [data-theme="light"] {
+  --color-bg:             #f5f4f0;
+  --color-surface:        #f9f8f5;
+  --color-surface-2:      #ffffff;
+  --color-surface-offset: #edeae4;
+  --color-divider:        #dcd9d5;
+  --color-border:         #d0cdc6;
+
+  --color-text:           #1a1814;
+  --color-text-muted:     #6b6a66;
+  --color-text-faint:     #b0afa9;
+  --color-text-inverse:   #f9f8f4;
+
+  /* Navy-blue accent — authoritative, financial */
+  --color-primary:        #0b3f6e;
+  --color-primary-hover:  #082f55;
+  --color-primary-active: #051e38;
+  --color-primary-light:  #e8f0f8;
+
+  /* Gold accent — premium */
+  --color-gold:           #b8860b;
+  --color-gold-light:     #fdf6e3;
+
+  /* Success */
+  --color-success:        #1e6b3c;
+  --color-success-light:  #e8f5ed;
+
+  --radius-sm: 0.375rem;
+  --radius-md: 0.625rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --radius-full: 9999px;
+
+  --transition: 180ms cubic-bezier(0.16, 1, 0.3, 1);
+
+  --shadow-sm: 0 1px 3px rgba(10, 30, 60, 0.07);
+  --shadow-md: 0 4px 16px rgba(10, 30, 60, 0.10);
+  --shadow-lg: 0 12px 40px rgba(10, 30, 60, 0.14);
+
+  --text-xs:   clamp(0.75rem,  0.7rem  + 0.25vw, 0.875rem);
+  --text-sm:   clamp(0.875rem, 0.8rem  + 0.35vw, 1rem);
+  --text-base: clamp(1rem,     0.95rem + 0.25vw, 1.125rem);
+  --text-lg:   clamp(1.125rem, 1rem    + 0.75vw, 1.5rem);
+  --text-xl:   clamp(1.5rem,   1.2rem  + 1.25vw, 2.25rem);
+  --text-2xl:  clamp(2rem,     1.2rem  + 2.5vw,  3.5rem);
+  --text-hero: clamp(2.2rem,   1rem    + 3.2vw,  3.8rem);
+
+  --space-1: 0.25rem; --space-2: 0.5rem; --space-3: 0.75rem;
+  --space-4: 1rem;    --space-5: 1.25rem;--space-6: 1.5rem;
+  --space-8: 2rem;    --space-10: 2.5rem;--space-12: 3rem;
+  --space-16: 4rem;   --space-20: 5rem;  --space-24: 6rem;
+  --space-32: 8rem;
+
+  --content-default: 1100px;
+  --content-narrow: 720px;
+  --font-body: 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+  --font-display: 'Noto Serif KR', 'Batang', serif;
+}
+
+[data-theme="dark"] {
+  --color-bg:             #111218;
+  --color-surface:        #16171e;
+  --color-surface-2:      #1c1d26;
+  --color-surface-offset: #1e1f28;
+  --color-divider:        #252630;
+  --color-border:         #32334a;
+  --color-text:           #d4d5df;
+  --color-text-muted:     #7a7b90;
+  --color-text-faint:     #4a4b60;
+  --color-text-inverse:   #111218;
+  --color-primary:        #5a9fd4;
+  --color-primary-hover:  #3d87c0;
+  --color-primary-active: #2870aa;
+  --color-primary-light:  #1a2535;
+  --color-gold:           #e8b84d;
+  --color-gold-light:     #2a241a;
+  --color-success:        #4caf78;
+  --color-success-light:  #152515;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.3);
+  --shadow-md: 0 4px 16px rgba(0,0,0,0.4);
+  --shadow-lg: 0 12px 40px rgba(0,0,0,0.5);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    --color-bg: #111218; --color-surface: #16171e; --color-surface-2: #1c1d26;
+    --color-surface-offset: #1e1f28; --color-divider: #252630; --color-border: #32334a;
+    --color-text: #d4d5df; --color-text-muted: #7a7b90; --color-text-faint: #4a4b60;
+    --color-text-inverse: #111218; --color-primary: #5a9fd4; --color-primary-hover: #3d87c0;
+    --color-primary-active: #2870aa; --color-primary-light: #1a2535;
+    --color-gold: #e8b84d; --color-gold-light: #2a241a;
+    --color-success: #4caf78; --color-success-light: #152515;
+    --shadow-sm: 0 1px 3px rgba(0,0,0,0.3); --shadow-md: 0 4px 16px rgba(0,0,0,0.4);
+    --shadow-lg: 0 12px 40px rgba(0,0,0,0.5);
+  }
+}
+
+/* ===== BASE ===== */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html {
+  -webkit-font-smoothing: antialiased;
+  text-size-adjust: none;
+  scroll-behavior: smooth;
+  scroll-padding-top: var(--space-20);
+}
+body {
+  min-height: 100dvh;
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  color: var(--color-text);
+  background-color: var(--color-bg);
+  line-height: 1.65;
+}
+img, picture, video { display: block; max-width: 100%; height: auto; }
+input, button, textarea, select { font: inherit; color: inherit; }
+h1, h2, h3, h4 { text-wrap: balance; line-height: 1.2; font-family: var(--font-display); }
+p, li { text-wrap: pretty; }
+button { cursor: pointer; background: none; border: none; }
+a { transition: color var(--transition), background var(--transition), box-shadow var(--transition); }
+::selection { background: rgba(11, 63, 110, 0.18); color: var(--color-text); }
+:focus-visible { outline: 2px solid var(--color-primary); outline-offset: 3px; border-radius: var(--radius-sm); }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+/* ===== LAYOUT HELPERS ===== */
+.container {
+  max-width: var(--content-default);
+  margin: 0 auto;
+  padding-inline: clamp(var(--space-6), 5vw, var(--space-16));
+}
+.container--narrow { max-width: var(--content-narrow); margin: 0 auto; padding-inline: clamp(var(--space-6), 5vw, var(--space-16)); }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border-width: 0; }
+
+/* ===== HEADER ===== */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: color-mix(in srgb, var(--color-bg) 88%, transparent);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--color-divider);
+  transition: box-shadow var(--transition);
+}
+.header--scrolled { box-shadow: var(--shadow-sm); }
+.header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-6);
+  padding-block: var(--space-4);
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  text-decoration: none;
+  color: var(--color-text);
+}
+.logo__icon {
+  flex-shrink: 0;
+}
+.logo__text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+.logo__title {
+  font-family: var(--font-display);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--color-primary);
+  letter-spacing: -0.01em;
+}
+.logo__sub {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+nav {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+}
+.nav__links {
+  display: flex;
+  gap: var(--space-6);
+  list-style: none;
+}
+.nav__links a {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color var(--transition);
+}
+.nav__links a:hover { color: var(--color-primary); }
+.header__actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+.btn-header-cta {
+  padding: var(--space-2) var(--space-5);
+  background: var(--color-primary);
+  color: var(--color-text-inverse);
+  border-radius: var(--radius-full);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  text-decoration: none;
+  transition: background var(--transition), box-shadow var(--transition), transform var(--transition);
+}
+.btn-header-cta:hover {
+  background: var(--color-primary-hover);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-1px);
+}
+.theme-toggle {
+  width: 2.25rem; height: 2.25rem;
+  display: flex; align-items: center; justify-content: center;
+  border-radius: var(--radius-md);
+  color: var(--color-text-muted);
+  transition: background var(--transition), color var(--transition);
+}
+.theme-toggle:hover { background: var(--color-surface-offset); color: var(--color-text); }
+
+/* ===== HERO ===== */
+.hero {
+  position: relative;
+  min-height: 92vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+.hero__bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+.hero__bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+}
+.hero__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    110deg,
+    rgba(5, 15, 40, 0.82) 0%,
+    rgba(8, 25, 65, 0.68) 55%,
+    rgba(5, 15, 40, 0.4) 100%
+  );
+}
+.hero__content {
+  position: relative;
+  z-index: 1;
+  max-width: 680px;
+  padding-block: var(--space-32);
+}
+.hero__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-1) var(--space-4);
+  background: rgba(184, 134, 11, 0.25);
+  border: 1px solid rgba(184, 134, 11, 0.5);
+  border-radius: var(--radius-full);
+  font-size: var(--text-xs);
+  color: #f0d060;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: var(--space-6);
+}
+.hero__heading {
+  font-family: var(--font-display);
+  font-size: var(--text-hero);
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+  margin-bottom: var(--space-6);
+}
+.hero__heading em {
+  font-style: normal;
+  color: #7db8e8;
+}
+.hero__sub {
+  font-size: var(--text-lg);
+  color: rgba(255,255,255,0.82);
+  margin-bottom: var(--space-10);
+  line-height: 1.6;
+  font-weight: 300;
+  max-width: 56ch;
+}
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  align-items: center;
+}
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-4) var(--space-8);
+  background: var(--color-primary);
+  color: #fff;
+  border-radius: var(--radius-lg);
+  font-size: var(--text-base);
+  font-weight: 700;
+  text-decoration: none;
+  border: 2px solid transparent;
+  transition: all var(--transition);
+  box-shadow: 0 4px 20px rgba(11, 63, 110, 0.4);
+}
+.btn-primary:hover {
+  background: var(--color-primary-hover);
+  box-shadow: 0 8px 30px rgba(11, 63, 110, 0.55);
+  transform: translateY(-2px);
+}
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-4) var(--space-8);
+  border: 2px solid rgba(255,255,255,0.55);
+  color: #fff;
+  border-radius: var(--radius-lg);
+  font-size: var(--text-base);
+  font-weight: 600;
+  text-decoration: none;
+  transition: all var(--transition);
+}
+.btn-outline:hover {
+  background: rgba(255,255,255,0.12);
+  border-color: rgba(255,255,255,0.85);
+}
+.hero__stats {
+  display: flex;
+  gap: var(--space-8);
+  margin-top: var(--space-12);
+  padding-top: var(--space-8);
+  border-top: 1px solid rgba(255,255,255,0.2);
+  flex-wrap: wrap;
+}
+.hero__stat-item { display: flex; flex-direction: column; gap: var(--space-1); }
+.hero__stat-num {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 700;
+  color: #7db8e8;
+  line-height: 1;
+}
+.hero__stat-label {
+  font-size: var(--text-xs);
+  color: rgba(255,255,255,0.65);
+  font-weight: 400;
+}
+
+/* ===== TRUST BAR ===== */
+.trust-bar {
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-divider);
+  padding-block: var(--space-5);
+}
+.trust-bar__inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(var(--space-6), 4vw, var(--space-16));
+  flex-wrap: wrap;
+}
+.trust-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  font-weight: 500;
+  white-space: nowrap;
+}
+.trust-item svg { color: var(--color-gold); flex-shrink: 0; }
+.trust-divider { width: 1px; height: 1.25rem; background: var(--color-divider); }
+
+/* ===== SECTION SHARED ===== */
+section { padding-block: clamp(var(--space-16), 8vw, var(--space-32)); }
+.section-label {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+  margin-bottom: var(--space-4);
+}
+.section-title {
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  font-weight: 700;
+  color: var(--color-text);
+  letter-spacing: -0.02em;
+  margin-bottom: var(--space-5);
+}
+.section-desc {
+  font-size: var(--text-base);
+  color: var(--color-text-muted);
+  line-height: 1.7;
+  max-width: 58ch;
+}
+
+/* ===== PAIN POINTS ===== */
+.pain {
+  background: var(--color-bg);
+}
+.pain__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-12);
+  align-items: center;
+  margin-top: var(--space-12);
+}
+.pain__list { display: flex; flex-direction: column; gap: var(--space-4); }
+.pain__item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+  padding: var(--space-5) var(--space-6);
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-divider);
+  transition: box-shadow var(--transition);
+}
+.pain__item:hover { box-shadow: var(--shadow-md); }
+.pain__icon {
+  width: 2.5rem; height: 2.5rem; flex-shrink: 0;
+  display: flex; align-items: center; justify-content: center;
+  background: #fde8e8;
+  border-radius: var(--radius-md);
+  font-size: 1.2rem;
+}
+.pain__text strong {
+  display: block;
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: var(--space-1);
+}
+.pain__text p { font-size: var(--text-sm); color: var(--color-text-muted); }
+.pain__visual {
+  position: relative;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+}
+.pain__visual-inner {
+  background: linear-gradient(135deg, var(--color-primary) 0%, #1a5fa8 100%);
+  padding: var(--space-10);
+  color: white;
+  min-height: 380px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+.pain__visual-stat { margin-bottom: var(--space-6); }
+.pain__visual-stat-num {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 6vw, 5rem);
+  font-weight: 700;
+  line-height: 1;
+  color: #7db8e8;
+}
+.pain__visual-stat-label {
+  font-size: var(--text-sm);
+  color: rgba(255,255,255,0.75);
+  margin-top: var(--space-1);
+}
+.pain__visual-desc {
+  font-size: var(--text-sm);
+  color: rgba(255,255,255,0.65);
+  line-height: 1.6;
+}
+
+/* ===== SOLUTION (HOW IT WORKS) ===== */
+.solution {
+  background: var(--color-surface);
+}
+.solution__header { text-align: center; margin-bottom: var(--space-16); }
+.solution__header .section-desc { margin: 0 auto; }
+.steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-6);
+  position: relative;
+}
+.steps::before {
+  content: '';
+  position: absolute;
+  top: 2rem;
+  left: calc(12.5% + var(--space-3));
+  right: calc(12.5% + var(--space-3));
+  height: 2px;
+  background: linear-gradient(to right, var(--color-primary), var(--color-primary-hover));
+  opacity: 0.2;
+  z-index: 0;
+}
+.step {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-4);
+  padding: var(--space-6);
+}
+.step__num {
+  width: 4rem; height: 4rem;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--color-primary);
+  color: white;
+  border-radius: 50%;
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 700;
+  box-shadow: 0 4px 16px rgba(11, 63, 110, 0.3);
+  position: relative;
+}
+.step__title {
+  font-size: var(--text-base);
+  font-weight: 700;
+  color: var(--color-text);
+}
+.step__desc {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  line-height: 1.6;
+}
+
+/* ===== SERVICES ===== */
+.services {
+  background: var(--color-bg);
+}
+.services__header { margin-bottom: var(--space-12); }
+.services__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-6);
+}
+.service-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-divider);
+  border-radius: var(--radius-xl);
+  padding: var(--space-8);
+  transition: box-shadow var(--transition), transform var(--transition), border-color var(--transition);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+.service-card:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-4px);
+  border-color: var(--color-primary);
+}
+.service-card--featured {
+  background: linear-gradient(135deg, var(--color-primary) 0%, #1a5fa8 100%);
+  border: none;
+  color: white;
+}
+.service-card--featured .service-card__title,
+.service-card--featured .service-card__desc,
+.service-card--featured .service-card__list li {
+  color: rgba(255,255,255,0.9);
+}
+.service-card--featured .service-card__title { color: white; }
+.service-card__icon {
+  width: 3rem; height: 3rem;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--color-primary-light);
+  border-radius: var(--radius-md);
+  font-size: 1.4rem;
+}
+.service-card--featured .service-card__icon {
+  background: rgba(255,255,255,0.2);
+}
+.service-card__badge {
+  display: inline-block;
+  padding: var(--space-1) var(--space-3);
+  background: var(--color-gold);
+  color: white;
+  border-radius: var(--radius-full);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: var(--space-2);
+}
+.service-card__title {
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  font-weight: 700;
+  color: var(--color-text);
+}
+.service-card__desc {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  line-height: 1.6;
+}
+.service-card__list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin-top: auto;
+}
+.service-card__list li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+.service-card__list li::before {
+  content: '✓';
+  font-weight: 700;
+  color: var(--color-success);
+  flex-shrink: 0;
+}
+.service-card--featured .service-card__list li::before { color: #7dd0a0; }
+
+/* ===== FUND PRODUCTS ===== */
+.funds {
+  background: var(--color-surface);
+}
+.funds__header { text-align: center; margin-bottom: var(--space-12); }
+.funds__header .section-desc { margin: 0 auto; }
+.funds-tabs {
+  display: flex;
+  gap: var(--space-2);
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: var(--space-10);
+}
+.fund-tab {
+  padding: var(--space-2) var(--space-5);
+  border-radius: var(--radius-full);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  cursor: pointer;
+  border: 2px solid var(--color-divider);
+  color: var(--color-text-muted);
+  background: var(--color-bg);
+  transition: all var(--transition);
+}
+.fund-tab.active,
+.fund-tab:hover {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: white;
+}
+.funds__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-5);
+}
+.fund-card {
+  background: var(--color-surface-2);
+  border: 1px solid var(--color-divider);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  transition: box-shadow var(--transition);
+}
+.fund-card:hover { box-shadow: var(--shadow-md); }
+.fund-card__org {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-primary);
+  margin-bottom: var(--space-2);
+}
+.fund-card__name {
+  font-size: var(--text-base);
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: var(--space-3);
+  line-height: 1.3;
+}
+.fund-card__meta {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+.fund-meta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: var(--text-xs);
+  gap: var(--space-2);
+}
+.fund-meta-row__label {
+  color: var(--color-text-faint);
+  font-weight: 500;
+  flex-shrink: 0;
+}
+.fund-meta-row__val {
+  font-weight: 700;
+  color: var(--color-text);
+  text-align: right;
+}
+.fund-card__tag {
+  display: inline-block;
+  margin-top: var(--space-3);
+  padding: 0.2rem var(--space-3);
+  background: var(--color-primary-light);
+  color: var(--color-primary);
+  border-radius: var(--radius-full);
+  font-size: var(--text-xs);
+  font-weight: 600;
+}
+
+/* ===== TESTIMONIALS ===== */
+.testimonials {
+  background: linear-gradient(135deg, var(--color-primary) 0%, #1a5fa8 100%);
+  color: white;
+  padding-block: clamp(var(--space-16), 8vw, var(--space-32));
+}
+.testimonials__header { text-align: center; margin-bottom: var(--space-12); }
+.testimonials__header .section-title { color: white; }
+.testimonials__header .section-label { color: rgba(255,255,255,0.65); }
+.testimonials__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-6);
+}
+.testimonial-card {
+  background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: var(--radius-xl);
+  padding: var(--space-8);
+  backdrop-filter: blur(8px);
+  transition: background var(--transition);
+}
+.testimonial-card:hover { background: rgba(255,255,255,0.18); }
+.testimonial-card__quote {
+  font-size: var(--text-sm);
+  color: rgba(255,255,255,0.88);
+  line-height: 1.7;
+  margin-bottom: var(--space-6);
+  position: relative;
+  padding-top: var(--space-8);
+}
+.testimonial-card__quote::before {
+  content: '"';
+  position: absolute;
+  top: 0; left: 0;
+  font-family: var(--font-display);
+  font-size: 4rem;
+  line-height: 1;
+  color: rgba(255,255,255,0.25);
+}
+.testimonial-card__footer {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+.testimonial-card__avatar {
+  width: 2.5rem; height: 2.5rem;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.25);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: white;
+  flex-shrink: 0;
+}
+.testimonial-card__name {
+  font-weight: 700;
+  font-size: var(--text-sm);
+  color: white;
+}
+.testimonial-card__detail {
+  font-size: var(--text-xs);
+  color: rgba(255,255,255,0.6);
+}
+.testimonial-card__amount {
+  margin-left: auto;
+  padding: var(--space-1) var(--space-3);
+  background: rgba(184, 134, 11, 0.35);
+  border: 1px solid rgba(240, 208, 96, 0.4);
+  border-radius: var(--radius-full);
+  font-size: var(--text-xs);
+  color: #f0d060;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* ===== CTA SECTION ===== */
+.cta-section {
+  background: var(--color-bg);
+}
+.cta-box {
+  background: var(--color-surface);
+  border: 1px solid var(--color-divider);
+  border-radius: var(--radius-xl);
+  padding: clamp(var(--space-10), 6vw, var(--space-20));
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: var(--space-12);
+  align-items: center;
+  box-shadow: var(--shadow-md);
+}
+.cta-box__title {
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  font-weight: 700;
+  color: var(--color-text);
+  letter-spacing: -0.02em;
+  margin-bottom: var(--space-4);
+}
+.cta-box__title span { color: var(--color-primary); }
+.cta-box__desc {
+  font-size: var(--text-base);
+  color: var(--color-text-muted);
+  line-height: 1.7;
+}
+.cta-box__actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+  min-width: 220px;
+}
+.btn-cta-main {
+  display: block;
+  width: 100%;
+  text-align: center;
+  padding: var(--space-5) var(--space-8);
+  background: var(--color-primary);
+  color: white;
+  border-radius: var(--radius-lg);
+  font-size: var(--text-base);
+  font-weight: 700;
+  text-decoration: none;
+  transition: all var(--transition);
+  box-shadow: 0 6px 24px rgba(11, 63, 110, 0.35);
+}
+.btn-cta-main:hover {
+  background: var(--color-primary-hover);
+  box-shadow: 0 10px 36px rgba(11, 63, 110, 0.5);
+  transform: translateY(-2px);
+}
+.btn-cta-call {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-6);
+  border: 2px solid var(--color-divider);
+  border-radius: var(--radius-lg);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-text-muted);
+  text-decoration: none;
+  transition: all var(--transition);
+  width: 100%;
+  justify-content: center;
+}
+.btn-cta-call:hover { border-color: var(--color-primary); color: var(--color-primary); }
+.cta-note { font-size: var(--text-xs); color: var(--color-text-faint); text-align: center; }
+
+/* ===== FAQ ===== */
+.faq { background: var(--color-surface); }
+.faq__header { text-align: center; margin-bottom: var(--space-12); }
+.faq__header .section-desc { margin: 0 auto; }
+.faq__list {
+  max-width: 780px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+.faq-item {
+  border: 1px solid var(--color-divider);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+.faq-item__q {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding: var(--space-5) var(--space-6);
+  cursor: pointer;
+  background: var(--color-surface-2);
+  font-size: var(--text-base);
+  font-weight: 600;
+  color: var(--color-text);
+  transition: background var(--transition);
+  list-style: none;
+}
+.faq-item__q:hover { background: var(--color-surface-offset); }
+.faq-item__q::after {
+  content: '+';
+  font-size: 1.4rem;
+  font-weight: 400;
+  color: var(--color-primary);
+  flex-shrink: 0;
+  transition: transform var(--transition);
+}
+details[open] .faq-item__q::after { transform: rotate(45deg); }
+.faq-item__a {
+  padding: var(--space-5) var(--space-6);
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  line-height: 1.7;
+  background: var(--color-surface);
+  border-top: 1px solid var(--color-divider);
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background: var(--color-surface);
+  border-top: 1px solid var(--color-divider);
+  padding-block: var(--space-12);
+}
+.footer__inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: var(--space-12);
+  margin-bottom: var(--space-10);
+}
+.footer__brand .logo__title { font-size: var(--text-base); }
+.footer__brand p {
+  margin-top: var(--space-4);
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  line-height: 1.7;
+}
+.footer__col-title {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: var(--space-4);
+}
+.footer__links {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+.footer__links a {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  text-decoration: none;
+  transition: color var(--transition);
+}
+.footer__links a:hover { color: var(--color-primary); }
+.footer__contact { font-size: var(--text-sm); color: var(--color-text-muted); line-height: 1.8; }
+.footer__contact strong { color: var(--color-text); }
+.footer__bottom {
+  border-top: 1px solid var(--color-divider);
+  padding-top: var(--space-6);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+.footer__copy { font-size: var(--text-xs); color: var(--color-text-faint); }
+.footer__pplx a {
+  font-size: var(--text-xs);
+  color: var(--color-text-faint);
+  text-decoration: none;
+  transition: color var(--transition);
+}
+.footer__pplx a:hover { color: var(--color-text-muted); }
+
+/* ===== FLOATING CTA (mobile) ===== */
+.float-cta {
+  display: none;
+  position: fixed;
+  bottom: var(--space-6);
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 200;
+  white-space: nowrap;
+}
+.float-cta a {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-8);
+  background: var(--color-primary);
+  color: white;
+  border-radius: var(--radius-full);
+  font-weight: 700;
+  font-size: var(--text-sm);
+  text-decoration: none;
+  box-shadow: 0 8px 32px rgba(11, 63, 110, 0.5);
+  transition: all var(--transition);
+}
+.float-cta a:hover { background: var(--color-primary-hover); transform: translateY(-2px); }
+
+/* ===== ANIMATIONS ===== */
+.fade-in { opacity: 0; transform: translateY(24px); transition: opacity 0.6s ease, transform 0.6s ease; }
+.fade-in.visible { opacity: 1; transform: translateY(0); }
+.fade-in-delay-1 { transition-delay: 0.1s; }
+.fade-in-delay-2 { transition-delay: 0.2s; }
+.fade-in-delay-3 { transition-delay: 0.3s; }
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+  .nav__links { display: none; }
+  .pain__grid { grid-template-columns: 1fr; }
+  .pain__visual { display: none; }
+  .steps { grid-template-columns: repeat(2, 1fr); }
+  .steps::before { display: none; }
+  .services__grid { grid-template-columns: 1fr; }
+  .funds__grid { grid-template-columns: repeat(2, 1fr); }
+  .testimonials__grid { grid-template-columns: 1fr; }
+  .cta-box { grid-template-columns: 1fr; }
+  .cta-box__actions { flex-direction: row; flex-wrap: wrap; min-width: unset; }
+  .btn-cta-main, .btn-cta-call { width: auto; }
+  .footer__inner { grid-template-columns: 1fr 1fr; }
+  .float-cta { display: block; }
+}
+@media (max-width: 600px) {
+  .hero__stats { gap: var(--space-5); }
+  .hero__actions { flex-direction: column; align-items: flex-start; }
+  .steps { grid-template-columns: 1fr; }
+  .funds__grid { grid-template-columns: 1fr; }
+  .footer__inner { grid-template-columns: 1fr; }
+  .trust-bar__inner { gap: var(--space-4); }
+  .trust-divider { display: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="header" id="header">
+  <div class="container">
+    <div class="header__inner">
+      <a href="#" class="logo" aria-label="홈으로 이동">
+        <svg class="logo__icon" aria-hidden="true" width="36" height="36" viewBox="0 0 36 36" fill="none">
+          <rect width="36" height="36" rx="8" fill="#0b3f6e"/>
+          <path d="M9 26V14l9-5 9 5v12" stroke="#7db8e8" stroke-width="1.5" stroke-linejoin="round"/>
+          <rect x="14" y="18" width="8" height="8" rx="1" fill="white" opacity="0.9"/>
+          <path d="M18 18v8" stroke="#0b3f6e" stroke-width="1"/>
+          <circle cx="26" cy="10" r="4" fill="#b8860b"/>
+          <path d="M24.5 10l1 1.2 2.2-2.4" stroke="white" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <div class="logo__text">
+          <span class="logo__title">정책자금 컨설팅</span>
+          <span class="logo__sub">소상공인 전문 금융 매칭</span>
+        </div>
+      </a>
+      <nav aria-label="주요 메뉴">
+        <ul class="nav__links">
+          <li><a href="#services">서비스</a></li>
+          <li><a href="#funds">자금상품</a></li>
+          <li><a href="#testimonials">성공사례</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+      <div class="header__actions">
+        <button class="theme-toggle" data-theme-toggle aria-label="다크모드 전환">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a href="#contact" class="btn-header-cta">무료 상담</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" aria-label="메인 히어로">
+  <div class="hero__bg">
+    <img src="hero-consultant.png" alt="서울 전경이 보이는 사무실에서 정책자금 서류를 검토하는 전문 컨설턴트" loading="eager" fetchpriority="high">
+  </div>
+  <div class="hero__overlay"></div>
+  <div class="container">
+    <div class="hero__content">
+      <div class="hero__badge" aria-label="2026년 통합공고 반영">
+        <svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor"><circle cx="6" cy="6" r="6"/></svg>
+        2026년 정책자금 통합공고 반영
+      </div>
+      <h1 class="hero__heading">
+        내 사업에 맞는 <em>정책자금</em>, 3분 안에 찾아드립니다
+      </h1>
+      <p class="hero__sub">
+        중소벤처기업부·신용보증재단·서민금융 전 상품을 한 번에 분석.<br>
+        고객 정보 입력 즉시 최적 자금을 매칭해 드립니다.
+      </p>
+      <div class="hero__actions">
+        <a href="#contact" class="btn-primary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          무료 자금 진단 받기
+        </a>
+        <a href="#services" class="btn-outline">서비스 알아보기</a>
+      </div>
+      <div class="hero__stats">
+        <div class="hero__stat-item">
+          <span class="hero__stat-num">3.3조</span>
+          <span class="hero__stat-label">2026년 소진공 정책자금 규모</span>
+        </div>
+        <div class="hero__stat-item">
+          <span class="hero__stat-num">70%+</span>
+          <span class="hero__stat-label">평균 대출 승인율</span>
+        </div>
+        <div class="hero__stat-item">
+          <span class="hero__stat-num">20+</span>
+          <span class="hero__stat-label">연계 금융상품 수</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TRUST BAR ===== -->
+<div class="trust-bar" aria-label="지원 기관">
+  <div class="container">
+    <div class="trust-bar__inner">
+      <div class="trust-item">
+        <svg width="16" height="16" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2L3 7v11h5v-5h4v5h5V7L10 2z"/></svg>
+        소상공인시장진흥공단
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-item">
+        <svg width="16" height="16" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2L3 7v11h5v-5h4v5h5V7L10 2z"/></svg>
+        신용보증재단
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-item">
+        <svg width="16" height="16" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2L3 7v11h5v-5h4v5h5V7L10 2z"/></svg>
+        서민금융진흥원
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-item">
+        <svg width="16" height="16" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2L3 7v11h5v-5h4v5h5V7L10 2z"/></svg>
+        신용보증기금
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-item">
+        <svg width="16" height="16" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2L3 7v11h5v-5h4v5h5V7L10 2z"/></svg>
+        기업은행·국민은행·신한은행
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== PAIN POINTS ===== -->
+<section class="pain" id="about" aria-label="소상공인 자금조달의 어려움">
+  <div class="container">
+    <div class="pain__grid">
+      <div>
+        <p class="section-label fade-in">왜 어려운가</p>
+        <h2 class="section-title fade-in fade-in-delay-1">혼자 하면 놓치게 되는<br>정책자금의 현실</h2>
+        <p class="section-desc fade-in fade-in-delay-2" style="margin-bottom: var(--space-8);">
+          수십 가지 자금 종류, 기관마다 다른 조건, 예산 소진으로 인한 조기 마감—<br>
+          혼자 신청하면 최적의 자금을 놓치거나 부결될 가능성이 높습니다.
+        </p>
+        <div class="pain__list">
+          <div class="pain__item fade-in fade-in-delay-1">
+            <div class="pain__icon">😓</div>
+            <div class="pain__text">
+              <strong>정보가 너무 많고 복잡하다</strong>
+              <p>중앙·지자체·민간 기관 합산 20종 이상의 자금, 어디서 시작해야 할지 막막합니다.</p>
+            </div>
+          </div>
+          <div class="pain__item fade-in fade-in-delay-2">
+            <div class="pain__icon">📋</div>
+            <div class="pain__text">
+              <strong>서류 준비가 두렵다</strong>
+              <p>국세·지방세 완납증명, 재무제표, 임대차계약서… 빠뜨린 서류 하나로 부결됩니다.</p>
+            </div>
+          </div>
+          <div class="pain__item fade-in fade-in-delay-3">
+            <div class="pain__icon">⏰</div>
+            <div class="pain__text">
+              <strong>예산이 선착순으로 소진된다</strong>
+              <p>분기 첫째 주에 접수가 몰려 며칠 만에 예산이 동나는 경우가 빈번합니다.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="pain__visual fade-in fade-in-delay-2">
+        <div class="pain__visual-inner">
+          <div class="pain__visual-stat">
+            <div class="pain__visual-stat-num">35–40%</div>
+            <div class="pain__visual-stat-label">세금 체납으로 인한 부결 비율</div>
+          </div>
+          <p class="pain__visual-desc">
+            실제 정책자금 심사 데이터 기준, 부결 사유 1위는 국세·지방세 체납입니다.
+            단 1원이라도 체납이 있으면 100% 부결 처리됩니다.<br><br>
+            전문가 사전 진단을 통해 이런 실수를 미리 방지할 수 있습니다.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== HOW IT WORKS ===== -->
+<section class="solution" id="process" aria-label="진행 프로세스">
+  <div class="container">
+    <div class="solution__header">
+      <p class="section-label fade-in">프로세스</p>
+      <h2 class="section-title fade-in fade-in-delay-1">상담부터 승인까지 4단계</h2>
+      <p class="section-desc fade-in fade-in-delay-2">전문 컨설턴트가 처음부터 끝까지 함께합니다. 고객은 서류만 준비하면 됩니다.</p>
+    </div>
+    <div class="steps">
+      <div class="step fade-in">
+        <div class="step__num">1</div>
+        <div class="step__title">무료 초기 상담</div>
+        <p class="step__desc">업종·업력·신용점수·매출·부채 현황을 파악합니다. 소요 시간 약 15분.</p>
+      </div>
+      <div class="step fade-in fade-in-delay-1">
+        <div class="step__num">2</div>
+        <div class="step__title">AI 자금 매칭</div>
+        <p class="step__desc">입력된 정보를 바탕으로 적합한 자금을 자동 분석해 우선순위 TOP 3를 도출합니다.</p>
+      </div>
+      <div class="step fade-in fade-in-delay-2">
+        <div class="step__num">3</div>
+        <div class="step__title">서류 준비 지원</div>
+        <p class="step__desc">맞춤형 체크리스트를 제공하고, 서류 검수·보완까지 함께 진행합니다.</p>
+      </div>
+      <div class="step fade-in fade-in-delay-3">
+        <div class="step__num">4</div>
+        <div class="step__title">신청 대행·승인 관리</div>
+        <p class="step__desc">온라인 신청 대행부터 심사 진행 모니터링, 승인 후 사후 관리까지 원스톱 지원합니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section class="services" id="services" aria-label="서비스 안내">
+  <div class="container">
+    <div class="services__header">
+      <p class="section-label fade-in">서비스</p>
+      <h2 class="section-title fade-in fade-in-delay-1">소상공인에게 필요한<br>모든 금융 서비스</h2>
+    </div>
+    <div class="services__grid">
+      <div class="service-card fade-in">
+        <div class="service-card__icon">🔍</div>
+        <h3 class="service-card__title">자금 매칭 진단</h3>
+        <p class="service-card__desc">고객 프로필을 분석해 신청 가능한 자금 목록과 승인 가능성을 실시간으로 산출합니다.</p>
+        <ul class="service-card__list">
+          <li>신용점수·업력 기반 자동 분류</li>
+          <li>자금별 금리·한도 비교</li>
+          <li>부결 위험 사전 진단</li>
+        </ul>
+      </div>
+      <div class="service-card service-card--featured fade-in fade-in-delay-1">
+        <div class="service-card__badge">인기</div>
+        <div class="service-card__icon">📑</div>
+        <h3 class="service-card__title">서류 준비 & 신청 대행</h3>
+        <p class="service-card__desc">국세청·홈택스·정부24 서류 발급 가이드부터 신청서 작성 및 제출 대행까지 전 과정을 지원합니다.</p>
+        <ul class="service-card__list">
+          <li>맞춤형 서류 체크리스트 제공</li>
+          <li>서류 완결성 검수</li>
+          <li>소진공·신용보증 신청 대행</li>
+        </ul>
+      </div>
+      <div class="service-card fade-in fade-in-delay-2">
+        <div class="service-card__icon">📊</div>
+        <h3 class="service-card__title">사후 관리 & 재매칭</h3>
+        <p class="service-card__desc">승인 후 자금 활용 점검, 6개월 성실 상환 후 추가 자금 매칭, 분기별 정책 변동 알림을 제공합니다.</p>
+        <ul class="service-card__list">
+          <li>심사 진행 상황 모니터링</li>
+          <li>추가 자금 재매칭 안내</li>
+          <li>금리 인하 기회 알림</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FUND PRODUCTS ===== -->
+<section class="funds" id="funds" aria-label="주요 자금 상품">
+  <div class="container">
+    <div class="funds__header">
+      <p class="section-label fade-in">주요 자금 상품</p>
+      <h2 class="section-title fade-in fade-in-delay-1">2026년 현재 신청 가능한 자금</h2>
+      <p class="section-desc fade-in fade-in-delay-2">예산 규모·금리·한도를 한눈에 비교하세요.</p>
+    </div>
+    <div class="funds__grid">
+      <div class="fund-card fade-in">
+        <div class="fund-card__org">소상공인시장진흥공단</div>
+        <div class="fund-card__name">일반경영안정자금</div>
+        <div class="fund-card__meta">
+          <div class="fund-meta-row">
+            <span class="fund-meta-row__label">한도</span>
+            <span class="fund-meta-row__val">최대 7,000만원</span>
+          </div>
+          <div class="fund-meta-row">
+            <span class="fund-meta-row__label">금리</span>
+            <span class="fund-meta-row__val">기준금리 + 0.85%</span>
+          </div>
+          <div class="fund-meta-row">
+            <span class="fund-meta-row__label">기간</span>
+            <span class="fund-meta-row__val">5년 (1년 거치)</span>
+          </div>
+        </div>
+        <span class="fund-card__tag">업력 무관</span>
+      </div>
+      <div class="fund-card fade-in fade-in-delay-1">
+        <div class="fund-card__org">소상공인시장진흥공단</div>
+        <div class="fund-card__name">신용취약 소상공인 자금</div>
+        <div class="fund-card__meta">
+          <div class="fund-meta-row">
+            <span class="fund-meta-row__label">한도</span>
+            <span class="fund-meta-row__val">최대 5,000만원</span>
+          </div>
+          <div class="fund-meta-row">
+            <span class="fund-meta-row__label">금리</span>
+            <span class="fund-meta-row__val">기준금리 + 1.6%</span>
+          </div>
+          <div class="fund-meta-row">
+            <span class="fund-meta-row__label">대상</span>
+            <span class="fund-meta-row__val">NCB 839점 이하</span>
+          </div>
+        </div>
+        <span class="fund-card__tag">저신용자 가능</span>
+      </div>
+      <div class="fund-card fade-in fade-in-delay-2">
+        <div class="fund-card__org">소상공인시장진흥공단</div>
+        <div class="fund-card__name">혁신성장촉진자금</div>
+        <div class="fund-card__meta">
+          <div class="fund-meta-row">
+            <span class="fund-meta-row__label">한도</span>
+            <span class="fund-meta-row__val">최대 1억원</span>
+          </div>
+          <div class="fund-meta-row">
+            <span class="fund-meta-row__label">금리</span>
+            <span class="fund-meta-row__val">기준금리 + 0.45%</span>
+          </div>
+          <div class="fund-meta-row">
+            <span class="fund-meta-row__label">대상</span>
+            <span class="fund-meta-row__val">수출·매출신장·혁신</span>
+          </div>
+        </div>
+        <span class="fund-card__tag">직접대출</span>
+      </div>
+      <div class="fund-card fade-in">
+        <div class="fund-card__org">서민금융진흥원</div>
+        <div class="fund-card__name">미소금융 창업·운영자금</div>
+        <div class="fund-card__meta">
+          <div class="fund-meta-row">
+            <span class="fund-meta-row__label">한도</span>
+            <span class="fund-meta-row__val">최대 7,000만원</span>
+          </div>
+          <div class="fund-meta-row">
+            <span class="fund-meta-row__label">금리</span>
+            <span class="fund-meta-row__val">연 2~4.5%</span>
+          </div>
+          <div class="fund-meta-row">
+            <span class="fund-meta-row__label">대상</span>
+            <span class="fund-meta-row__val">기초수급자·차상위</span>
+          </div>
+        </div>
+        <span class="fund-card__tag">무담보·무보증</span>
+      </div>
+      <div class="fund-card fade-in fade-in-delay-1">
+        <div class="fund-card__org">신용보증재단 연계</div>
+        <div class="fund-card__name">소상공인 성장촉진 보증부대출</div>
+        <div class="fund-card__meta">
+          <div class="fund-meta-row">
+            <span class="fund-meta-row__label">한도</span>
+            <span class="fund-meta-row__val">개인 5천만·법인 1억</span>
+          </div>
+          <div class="fund-meta-row">
+            <span class="fund-meta-row__label">보증</span>
+            <span class="fund-meta-row__val">90% (보증료 0.8%)</span>
+          </div>
+          <div class="fund-meta-row">
+            <span class="fund-meta-row__label">기간</span>
+            <span class="fund-meta-row__val">최대 10년 (3년 거치)</span>
+          </div>
+        </div>
+        <span class="fund-card__tag">은행 원스톱</span>
+      </div>
+      <div class="fund-card fade-in fade-in-delay-2">
+        <div class="fund-card__org">기업은행</div>
+        <div class="fund-card__name">소상공인 가치성장대출</div>
+        <div class="fund-card__meta">
+          <div class="fund-meta-row">
+            <span class="fund-meta-row__label">한도</span>
+            <span class="fund-meta-row__val">최대 30억원</span>
+          </div>
+          <div class="fund-meta-row">
+            <span class="fund-meta-row__label">우대금리</span>
+            <span class="fund-meta-row__val">최대 -1.5%p</span>
+          </div>
+          <div class="fund-meta-row">
+            <span class="fund-meta-row__label">대상</span>
+            <span class="fund-meta-row__val">디지털전환·수출확대</span>
+          </div>
+        </div>
+        <span class="fund-card__tag">스마트기술 우대</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section class="testimonials" id="testimonials" aria-label="고객 성공 사례">
+  <div class="container">
+    <div class="testimonials__header">
+      <p class="section-label">성공 사례</p>
+      <h2 class="section-title">실제 고객들의 이야기</h2>
+    </div>
+    <div class="testimonials__grid">
+      <div class="testimonial-card fade-in">
+        <p class="testimonial-card__quote">처음엔 세금 체납이 있어서 어렵다고만 생각했는데, 컨설턴트가 완납 후 최적 시점을 알려줘서 신청 2주 만에 승인됐습니다. 혼자 했으면 몰랐을 것 같아요.</p>
+        <div class="testimonial-card__footer">
+          <div class="testimonial-card__avatar">김</div>
+          <div>
+            <div class="testimonial-card__name">김○○ 대표</div>
+            <div class="testimonial-card__detail">음식점 · 업력 3년</div>
+          </div>
+          <div class="testimonial-card__amount">5,000만원 승인</div>
+        </div>
+      </div>
+      <div class="testimonial-card fade-in fade-in-delay-1">
+        <p class="testimonial-card__quote">신용점수가 780점대라 어떤 자금이 맞는지 몰랐는데, 성장촉진 보증부대출과 가치성장대출 조합을 추천받아 총 1억 5천을 낮은 금리로 받을 수 있었습니다.</p>
+        <div class="testimonial-card__footer">
+          <div class="testimonial-card__avatar">이</div>
+          <div>
+            <div class="testimonial-card__name">이○○ 대표</div>
+            <div class="testimonial-card__detail">소매업 · 업력 5년</div>
+          </div>
+          <div class="testimonial-card__amount">1억 5천 승인</div>
+        </div>
+      </div>
+      <div class="testimonial-card fade-in fade-in-delay-2">
+        <p class="testimonial-card__quote">서류 준비만 알려주는 게 아니라 심사관에게 어떤 포인트를 강조해야 하는지까지 코칭해줘서 승인율이 높아진 것 같습니다. 재도전 자금으로 재기에 성공했어요.</p>
+        <div class="testimonial-card__footer">
+          <div class="testimonial-card__avatar">박</div>
+          <div>
+            <div class="testimonial-card__name">박○○ 대표</div>
+            <div class="testimonial-card__detail">제조업 · 재창업</div>
+          </div>
+          <div class="testimonial-card__amount">7,000만원 승인</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA SECTION ===== -->
+<section class="cta-section" id="contact" aria-label="상담 신청">
+  <div class="container--narrow">
+    <div class="cta-box fade-in">
+      <div>
+        <h2 class="cta-box__title">지금 바로 <span>무료 자금 진단</span>을 받아보세요</h2>
+        <p class="cta-box__desc">
+          업종·업력·신용점수만 알려주시면 15분 안에 신청 가능한 정책자금 TOP 3와<br>
+          예상 승인 가능성, 필요 서류 목록을 무료로 제공해 드립니다.
+        </p>
+      </div>
+      <div class="cta-box__actions">
+        <a href="mailto:fujinilove@gmail.com?subject=%5B%EC%A0%95%EC%B1%85%EC%9E%90%EA%B8%88+%EB%AC%B4%EB%A3%8C+%EC%A7%84%EB%8B%A8+%EC%8B%A0%EC%B2%AD%5D&body=%EC%97%85%EC%A2%85%3A%0A%EC%97%85%EB%A0%A5%3A%0A%EC%8B%A0%EC%9A%A9%EC%A0%90%EC%88%98%20%EB%8C%80%EB%9E%B5%3A%0A%EC%9B%94%ED%8F%89%EA%B7%A0%20%EB%A7%A4%EC%B6%9C%3A%0A%ED%95%84%EC%9A%94%20%EC%9E%90%EA%B8%88%20%EA%B7%9C%EB%AA%A8%3A%0A%EC%97%B0%EB%9D%BD%EC%B2%98%3A" class="btn-cta-main">이메일로 진단 신청</a>
+        <a href="tel:010-0000-0000" class="btn-cta-call">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.42 2 2 0 0 1 3.58 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          전화 상담
+        </a>
+        <p class="cta-note">상담 비용 없음 · 부담 없이 문의하세요</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="faq" id="faq" aria-label="자주 묻는 질문">
+  <div class="container">
+    <div class="faq__header">
+      <p class="section-label fade-in">FAQ</p>
+      <h2 class="section-title fade-in fade-in-delay-1">자주 묻는 질문</h2>
+      <p class="section-desc fade-in fade-in-delay-2">정책자금 신청 전 궁금한 점을 미리 확인해 보세요.</p>
+    </div>
+    <div class="faq__list">
+      <details class="faq-item fade-in">
+        <summary class="faq-item__q">정책자금을 두 개 이상 동시에 받을 수 있나요?</summary>
+        <p class="faq-item__a">원칙적으로 동일 기관의 자금 중복 지원은 제한됩니다. 단, 소진공 정책자금과 신용보증재단 보증부 대출처럼 기관이 다른 자금은 조합이 가능합니다. 최적의 자금 조합은 상담을 통해 확인해 드립니다.</p>
+      </details>
+      <details class="faq-item fade-in fade-in-delay-1">
+        <summary class="faq-item__q">신용점수가 낮아도 정책자금을 받을 수 있나요?</summary>
+        <p class="faq-item__a">가능합니다. NCB 839점 이하의 중·저신용 소상공인을 위한 신용취약소상공인자금이 있으며, 더 낮은 경우 서민금융진흥원의 미소금융·햇살론 활용이 가능합니다. 신용관리 교육을 이수하면 우대 조건이 적용되는 상품도 있습니다.</p>
+      </details>
+      <details class="faq-item fade-in fade-in-delay-2">
+        <summary class="faq-item__q">창업 6개월밖에 되지 않았는데 신청할 수 있나요?</summary>
+        <p class="faq-item__a">대부분의 주요 정책자금은 업력 6개월 이상이면 신청 가능합니다. 미소금융 운영자금, 소공인특화자금, 신용보증기금 창업보증 등이 초기 사업자에게 적합합니다. 업종과 상황에 따라 맞는 자금을 안내해 드립니다.</p>
+      </details>
+      <details class="faq-item fade-in fade-in-delay-3">
+        <summary class="faq-item__q">신청부터 승인까지 얼마나 걸리나요?</summary>
+        <p class="faq-item__a">통상 서류 준비 2~3일, 심사 기간 7~14일로 총 2~3주가 소요됩니다. 은행 대리대출은 심사가 더 빠를 수 있으며, 소진공 직접대출은 다소 길어질 수 있습니다. 서류 완결도가 높을수록 심사 기간이 단축됩니다.</p>
+      </details>
+      <details class="faq-item fade-in">
+        <summary class="faq-item__q">컨설팅 비용은 얼마인가요?</summary>
+        <p class="faq-item__a">초기 자금 진단 및 상담은 무료로 제공됩니다. 서류 준비 지원, 신청 대행 등 심화 서비스에 대한 안내는 상담 시 별도로 말씀드립니다. 부담 없이 먼저 연락해 주세요.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer aria-label="푸터">
+  <div class="container">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <a href="#" class="logo" style="margin-bottom: var(--space-4); display: inline-flex;">
+          <svg width="32" height="32" viewBox="0 0 36 36" fill="none">
+            <rect width="36" height="36" rx="8" fill="#0b3f6e"/>
+            <path d="M9 26V14l9-5 9 5v12" stroke="#7db8e8" stroke-width="1.5" stroke-linejoin="round"/>
+            <rect x="14" y="18" width="8" height="8" rx="1" fill="white" opacity="0.9"/>
+            <circle cx="26" cy="10" r="4" fill="#b8860b"/>
+            <path d="M24.5 10l1 1.2 2.2-2.4" stroke="white" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <div class="logo__text" style="margin-left: 0.6rem;">
+            <span class="logo__title">정책자금 컨설팅</span>
+          </div>
+        </a>
+        <p>소상공인·자영업자를 위한 전문 정책자금 컨설팅 서비스. 중소벤처기업부 정책자금부터 서민금융까지 최적의 자금을 찾아드립니다.</p>
+      </div>
+      <div>
+        <div class="footer__col-title">주요 서비스</div>
+        <ul class="footer__links">
+          <li><a href="#services">자금 매칭 진단</a></li>
+          <li><a href="#services">서류 준비 지원</a></li>
+          <li><a href="#services">신청 대행</a></li>
+          <li><a href="#services">사후 관리</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer__col-title">연락처</div>
+        <div class="footer__contact">
+          <p><strong>이메일</strong><br>fujinilove@gmail.com</p>
+          <p style="margin-top: var(--space-3);"><strong>지역</strong><br>서울특별시 강동구</p>
+          <p style="margin-top: var(--space-3);"><strong>운영시간</strong><br>평일 AM 09:00 – PM 18:00</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p class="footer__copy">© 2026 정책자금 컨설팅. 본 서비스는 정보 제공 목적이며, 금융 투자 조언이 아닙니다.</p>
+      <div class="footer__pplx">
+        <a href="https://www.perplexity.ai/computer" target="_blank" rel="noopener noreferrer">Created with Perplexity Computer</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== FLOATING CTA ===== -->
+<div class="float-cta" aria-hidden="true">
+  <a href="#contact">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+    무료 자금 진단
+  </a>
+</div>
+
+<script>
+// ===== DARK MODE TOGGLE =====
+(function(){
+  const t=document.querySelector('[data-theme-toggle]');
+  const r=document.documentElement;
+  let d=matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light';
+  r.setAttribute('data-theme',d);
+  if(t){
+    const updateIcon=()=>{
+      t.innerHTML=d==='dark'
+        ?'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>'
+        :'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
+      t.setAttribute('aria-label','Switch to '+(d==='dark'?'light':'dark')+' mode');
+    };
+    updateIcon();
+    t.addEventListener('click',()=>{
+      d=d==='dark'?'light':'dark';
+      r.setAttribute('data-theme',d);
+      updateIcon();
+    });
+  }
+})();
+
+// ===== HEADER SCROLL =====
+(function(){
+  const header=document.getElementById('header');
+  window.addEventListener('scroll',()=>{
+    header.classList.toggle('header--scrolled', window.scrollY > 20);
+  }, {passive: true});
+})();
+
+// ===== FADE-IN ANIMATIONS =====
+(function(){
+  const els=document.querySelectorAll('.fade-in');
+  const obs=new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){
+        e.target.classList.add('visible');
+        obs.unobserve(e.target);
+      }
+    });
+  }, {threshold: 0.12, rootMargin: '0px 0px -40px 0px'});
+  els.forEach(el=>obs.observe(el));
+})();
+</script>
+
+<script data-pplx-inline-edit>
+(function(){
+  if(window===window.top)return;
+  function inlineAll(orig,clone){
+    if(orig.nodeType!==1)return;
+    try{
+      var cs=getComputedStyle(orig);
+      var t='';
+      for(var i=0;i<cs.length;i++){t+=cs[i]+':'+cs.getPropertyValue(cs[i])+';';}
+      clone.style.cssText=t;
+    }catch(e){}
+    var oc=orig.children,cc=clone.children;
+    for(var j=0;j<oc.length&&j<cc.length;j++){inlineAll(oc[j],cc[j]);}
+  }
+  function stripExternal(clone){
+    var imgs=clone.querySelectorAll('img');
+    for(var i=0;i<imgs.length;i++){
+      var s=imgs[i].getAttribute('src');
+      if(s&&!s.startsWith('data:'))imgs[i].removeAttribute('src');
+    }
+    var all=clone.querySelectorAll('*');
+    for(var i=0;i<all.length;i++){
+      var st=all[i].style.cssText;
+      if(st&&st.indexOf('url(')>=0){
+        all[i].style.cssText=st.replace(/url\(["']?(?!data:)[^)"']*["']?\)/gi,'none');
+      }
+    }
+  }
+  window.addEventListener('message',function(e){
+    if(!e.data||e.data.type!=='INLINE_EDIT_CAPTURE_REQUEST')return;
+    var scrollX=window.scrollX||window.pageXOffset||0;
+    var scrollY=window.scrollY||window.pageYOffset||0;
+    var w=window.innerWidth,h=window.innerHeight;
+    try{
+      var clone=document.documentElement.cloneNode(true);
+      var rm=clone.querySelectorAll('script,link[rel="stylesheet"],style');
+      for(var i=0;i<rm.length;i++){rm[i].remove();}
+      inlineAll(document.documentElement,clone);
+      stripExternal(clone);
+      var html=new XMLSerializer().serializeToString(clone);
+      var svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+w+'" height="'+h+'">'
+        +'<foreignObject width="100%" height="100%">'
+        +'<div xmlns="http://www.w3.org/1999/xhtml" style="width:'+w+'px;height:'+h+'px;overflow:hidden">'
+        +'<div style="transform:translate(-'+scrollX+'px,-'+scrollY+'px);transform-origin:top left">'
+        +html+'</div></div></foreignObject></svg>';
+      var svgUrl='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);
+      var img=new Image();
+      img.onload=function(){
+        var c=document.createElement('canvas');c.width=w;c.height=h;
+        c.getContext('2d').drawImage(img,0,0);
+        window.parent.postMessage({type:'INLINE_EDIT_SCREENSHOT_RESULT',dataUrl:c.toDataURL('image/png'),scrollX:scrollX,scrollY:scrollY},'*');
+      };
+      img.onerror=function(){
+        window.parent.postMessage({type:'INLINE_EDIT_SCREENSHOT_RESULT',dataUrl:null,scrollX:scrollX,scrollY:scrollY},'*');
+      };
+      img.src=svgUrl;
+    }catch(err){
+      window.parent.postMessage({type:'INLINE_EDIT_SCREENSHOT_RESULT',dataUrl:null,scrollX:scrollX,scrollY:scrollY},'*');
+    }
+  });
+})();
+</script></body>
+</html>
